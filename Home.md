@@ -1,2 +1,2 @@
 Welcome to the EventGhost wiki!
- [[Main_Page]]
+ [[Main_Page.mw]]
